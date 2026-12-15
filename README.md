@@ -31,8 +31,7 @@ More about backend engineering and cybersecurity
 
 ---
 
-### 📊 Top Used Languages
-[![Top Langs](https://github-readme-stats-xi-seven-96.vercel.app/api/top-langs/?username=nemchik&theme=dark&layout=compact)](https://github.com/ReZa7392j)
+[![Top Langs](https://github-readme-stats-xi-seven-96.vercel.app/api/top-langs/?username=ReZa7392j&theme=dark&layout=compact)](https://github.com/ReZa7392j)
 
 ---
 
