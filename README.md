@@ -18,6 +18,7 @@ More about backend engineering and cybersecurity
 ![Cloudflare](https://img.shields.io/static/v1?style=flat-square&logo=cloudflare&logoColor=white&label=&labelColor=F38020&message=Cloudflare&color=16171d)
 ![curl](https://img.shields.io/static/v1?style=flat-square&logo=curl&logoColor=white&label=&labelColor=073551&message=curl&color=16171d)
 ![Docker](https://img.shields.io/static/v1?style=flat-square&logo=docker&logoColor=white&label=&labelColor=2496ED&message=Docker&color=16171d)
+![Fastify](https://img.shields.io/static/v1?style=flat-square&logo=fastify&logoColor=white&label=&labelColor=CB3837&message=Fastify&color=16171d)
 ![Git](https://img.shields.io/static/v1?style=flat-square&logo=git&logoColor=white&label=&labelColor=F05032&message=Git&color=16171d)
 ![GitHub](https://img.shields.io/static/v1?style=flat-square&logo=github&logoColor=white&label=&labelColor=181717&message=GitHub&color=16171d)
 ![GitHub Actions](https://img.shields.io/static/v1?style=flat-square&logo=githubactions&logoColor=white&label=&labelColor=2088FF&message=GitHub%20Actions&color=16171d)
